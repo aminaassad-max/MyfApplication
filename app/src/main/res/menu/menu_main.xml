@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:ignore="ExtraText">
+
+    <group>
+        <item
+            android:id="@+id/calc_standard"
+            android:orderInCategory="100"
+            app:showAsAction="never"
+            android:title="Standard" />
+        <item
+            android:id="@+id/calc_scientifique"
+            android:orderInCategory="101"
+            app:showAsAction="never"
+            android:title="Scientifique" />
+        <item
+            android:id="@+id/calc_graphique"
+            android:orderInCategory="102"
+            app:showAsAction="never"
+            android:title="Graphique" />
+        <item
+            android:id="@+id/calc_programmeur"
+            android:orderInCategory="103"
+            app:showAsAction="never"
+            android:title="Programmeur" />
+        <item
+            android:id="@+id/calc_devise"
+            android:orderInCategory="104"
+            app:showAsAction="never"
+            android:title="Devise" />
+        <item
+            android:id="@+id/calc_volume"
+            android:orderInCategory="105"
+            app:showAsAction="never"
+            android:title="Volume" />
+        <item
+            android:id="@+id/calc_longueur"
+            android:orderInCategory="106"
+            app:showAsAction="never"
+            android:title="Longueur" />
+        <item
+            android:id="@+id/calc_poidsetmasse"
+            android:orderInCategory="107"
+            app:showAsAction="never"
+            android:title="Poids et Masse" />
+        <item
+            android:id="@+id/calc_temperature"
+            android:orderInCategory="108"
+            app:showAsAction="never"
+            android:title="Température" />
+    </group>
+
+</menu>
